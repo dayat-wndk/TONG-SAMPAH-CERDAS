@@ -8,7 +8,7 @@ Original file is located at
     https://colab.research.google.com/drive/1cNsi7JHmW8gE9tEKDlpEi693mAHdKk1D
 """
 
-! pip install kagglehub
+
 
 import os
 import kagglehub
